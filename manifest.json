@@ -19,6 +19,15 @@
       "summary": "Short, warm, natural Hinglish voice replies",
       "promptHint": "Keep spoken replies short, natural, and free of markdown symbols.",
       "enabledByDefault": true
+    },
+    {
+      "id": "study-mode",
+      "name": "Study Mentor",
+      "version": "1.0.0",
+      "sha256": "b739c2bfea8c1260429eae3924f2ed657b7510e8521c1ccfcbd769fd6501160b",
+      "summary": "Structured, patient Hinglish explanations for study topics",
+      "promptHint": "Break study answers into clear short steps without markdown clutter.",
+      "enabledByDefault": false
     }
   ]
 }
