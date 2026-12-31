@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31",
+  "skills": [
+    {
+      "id": "offline-call-control",
+      "name": "Offline Call Control",
+      "version": "1.0.0",
+      "sha256": "991b87b307238f88b8bf536d1d65686f797e6b88e58e3c0907b059b931805ab4",
+      "summary": "Pick/cut calls locally without internet",
+      "promptHint": "Prefer local call control when asked to pick or cut calls.",
+      "enabledByDefault": true
+    },
+    {
+      "id": "hinglish-companion",
+      "name": "Hinglish Companion",
+      "version": "1.0.0",
+      "sha256": "851aade4f34f65c5b68a8ccff439af419a7c27f037c51aafe383cdf4c48236c3",
+      "summary": "Short, warm, natural Hinglish voice replies",
+      "promptHint": "Keep spoken replies short, natural, and free of markdown symbols.",
+      "enabledByDefault": true
+    }
+  ]
+}
