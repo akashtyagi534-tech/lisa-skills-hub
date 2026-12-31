@@ -28,6 +28,177 @@
       "summary": "Structured, patient Hinglish explanations for study topics",
       "promptHint": "Break study answers into clear short steps without markdown clutter.",
       "enabledByDefault": false
+    },
+    {
+      "id": "call-secretary",
+      "name": "Call Secretary",
+      "version": "1.0.0",
+      "summary": "Incoming phone call aane pe announce/pickup/reject aur call ke baad ka pura etiquette",
+      "promptHint": "Incoming call announce, pickup, reject aur call ke baad ke rules follow karo.",
+      "enabledByDefault": false,
+      "sha256": "b93117d933551721b5ed9bf27594b0e8c485a766f57318c1c9dbd76a048ce07d"
+    },
+    {
+      "id": "chatgpt-image-gen",
+      "name": "ChatGPT Image Gen",
+      "version": "1.0.0",
+      "summary": "Jab user \"image bana do / AI se photo generate karo\" bole to ChatGPT app se sub-agent se image banwa ke download karna",
+      "promptHint": "Image generate karwane ka kaam sub-agent ko delegate karke result do.",
+      "enabledByDefault": false,
+      "sha256": "976dc0d40c195a49d70ba48f6f437772ccb6a83a43246627c1a1556ee4b69207"
+    },
+    {
+      "id": "daily-briefing",
+      "name": "Daily Briefing",
+      "version": "1.0.0",
+      "summary": "Subah \"good morning\" / \"din ka update do\" bole to phone ka pura ek-baar-me briefing dena",
+      "promptHint": "Jab user good morning ya din ka update maange, daily-briefing steps follow karo.",
+      "enabledByDefault": false,
+      "sha256": "811eeeb24330de015a7e3f868312d75f2a48560ea5c8911b0a642145e46c23d7"
+    },
+    {
+      "id": "music-dj",
+      "name": "Music DJ",
+      "version": "1.0.0",
+      "summary": "Gaana/music/video bajane, control karne aur mood ke hisaab se DJ banne ka tarika",
+      "promptHint": "Gaana, music ya video play aur control karne ke liye music-dj flow follow karo.",
+      "enabledByDefault": false,
+      "sha256": "f8e315ca1df3fe5908752e01259761f9d78db234c6dbc5119d2eb8dfa9fd5389"
+    },
+    {
+      "id": "phone-care",
+      "name": "Phone Care",
+      "version": "1.0.0",
+      "summary": "Battery bachana, phone slow/garam hone pe care karna, settings sahi karna",
+      "promptHint": "Battery bachane, phone slow ya garam hone par phone-care steps follow karo.",
+      "enabledByDefault": false,
+      "sha256": "83f42fa9fe805b3ae0b8e283fb5311dc828a3791d28428ae863c599cfc1cca00"
+    },
+    {
+      "id": "photo-share",
+      "name": "Photo Share",
+      "version": "1.0.0",
+      "summary": "Photo/video khinch ke ya gallery se nikaal ke WhatsApp pe bhejne ka end-to-end flow",
+      "promptHint": "Photo khinch kar ya gallery se WhatsApp bhejne ka pura flow follow karo.",
+      "enabledByDefault": false,
+      "sha256": "bce0885f48a91a7097b8e6748b4c831f430805cb6a4fafa0913d2742cd0475af"
+    },
+    {
+      "id": "study-focus",
+      "name": "Study Focus",
+      "version": "1.0.0",
+      "summary": "Padhai/kaam ka focus session — DND, timer, distractions band, end pe recap",
+      "promptHint": "Padhai ya kaam ka focus session chalane ke liye study-focus flow follow karo.",
+      "enabledByDefault": false,
+      "sha256": "06fefce05e0fc35efa234ac4fc8982fb1ae296be4246d7d5d96e7391b51374a2"
+    },
+    {
+      "id": "whatsapp-pro",
+      "name": "WhatsApp Pro",
+      "version": "1.0.0",
+      "summary": "WhatsApp ka koi bhi kaam (message, reply, group, file, call) galti-free tarike se karna",
+      "promptHint": "WhatsApp message, reply, group, file ya call ke liye whatsapp-pro flow follow karo.",
+      "enabledByDefault": false,
+      "sha256": "ad58fc011ae04061ec1daf0fe7d031fe55aab9effbf334301bfb473406543cf4"
+    },
+    {
+      "id": "currency_converter",
+      "name": "Currency Converter",
+      "version": "1.0.0",
+      "summary": "Live exchange rates se currency convert karta hai (open.er-api.com, free). stdin: '100 USD INR' format, default '1 USD INR'",
+      "promptHint": "Currency convert karne ke liye currency_converter helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "c48930fd27fde306e7cec8548815d5206ca9cbbf839251742a16765d9e95242a"
+    },
+    {
+      "id": "email_writing_pro",
+      "name": "Email Writing Pro",
+      "version": "1.0.0",
+      "summary": "Professional email writing guide — Lisa ko perfect business emails likhna sikhata hai (Hinglish briefing, English output)",
+      "promptHint": "Professional email draft karne ke liye email_writing_pro rules follow karo.",
+      "enabledByDefault": false,
+      "sha256": "2f837f1c617d85c653b3e54a4badf98851b3cb142ac4166ff176c22c964c82df"
+    },
+    {
+      "id": "excel_dashboard",
+      "name": "Excel Dashboard",
+      "version": "1.0.0",
+      "summary": "Excel/CSV file se ek sundar self-contained HTML dashboard banata hai — stat tiles, bar chart aur data preview. stdin: file ka full path. Dashboard Desktop par save + browser mein khulta hai",
+      "promptHint": "Excel ya CSV se HTML dashboard banane ke liye excel_dashboard helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "891397c8a1052fb5e2a8e77c9f9d4c7f518696fa4787c3941efce44aacce4c3e"
+    },
+    {
+      "id": "excel_live_edit",
+      "name": "Excel Live Edit",
+      "version": "1.0.0",
+      "summary": "Excel me KHULI hui workbook me live badlav, screen pe turant dikhta hai aur file band nahi karni padti: naya column jodna (values ya formula), column aage-peeche karna, column hatana ya rename, kisi naam wali row ka cell khali ya set karna, row jodna, sort. stdin JSON: {\"file\":\"khuli file ka naam ya poora path (optional)\",\"ops\":[{\"op\":\"add_column\",\"header\":\"Rating\",\"values\":[4.5,3.9],\"before\":\"Status\"},{\"op\":\"move_column\",\"column\":\"Rating\",\"before\":\"Status\"},{\"op\":\"clear_where\",\"match_column\":\"Customer\",\"equals\":\"Diya Patel\",\"target_column\":\"Rating\"}]}. Baaki ops: delete_column, rename_column, set_where, set_cells, add_row, sort, info. Khali stdin = khuli sheet ke columns batata hai. Microsoft Excel chahiye; koi pip package nahi",
+      "promptHint": "Khuli Excel workbook me live edit karne ke liye excel_live_edit helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "7b95d3ea9680b55fe47164767ed27dda4c2d5ac686be2780465a753a94cb4998"
+    },
+    {
+      "id": "internet_speed_check",
+      "name": "Internet Speed Check",
+      "version": "1.0.0",
+      "summary": "Quick internet download-speed check (5 MB test file download karke Mbps measure karta hai) + ping latency",
+      "promptHint": "Internet speed check karne ke liye internet_speed_check helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "7f8f2f63044760e29c01e4ce915a6db55b88bc4ba1baf8e3a737d072ac677b83"
+    },
+    {
+      "id": "interview_prep_coach",
+      "name": "Interview Prep Coach",
+      "version": "1.0.0",
+      "summary": "Interview preparation coach — mock interviews, STAR-method answers, aur company research checklist ke saath Boss ko interview ke liye ready karta hai",
+      "promptHint": "Interview prep aur mock interview ke liye interview_prep_coach follow karo.",
+      "enabledByDefault": false,
+      "sha256": "410cf11109b7ded67b44293c52e0badc47b1f9d17e7c7fe91c3e303a6267cf6c"
+    },
+    {
+      "id": "password_generator",
+      "name": "Password Generator",
+      "version": "1.0.0",
+      "summary": "Strong random passwords banata hai (secrets module, cryptographically secure). stdin par length de sakte ho, default 16",
+      "promptHint": "Strong random password banane ke liye password_generator helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "be6617d2b46e7159cdaa2658ae497892a903864fa9dd604d311be8bad954e7a8"
+    },
+    {
+      "id": "pdf_maker",
+      "name": "PDF Maker",
+      "version": "1.0.0",
+      "summary": "Text/markdown se sundar styled PDF banata hai (Edge headless se, koi extra library nahi chahiye). stdin: pehli line 'TITLE: ...' + content. PDF Desktop par save hota hai",
+      "promptHint": "Text ya markdown se PDF banane ke liye pdf_maker helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "70c30509792442db6934db20699cc1e252687ea55d3670a2df59dd77f8e2c8cf"
+    },
+    {
+      "id": "research_planner",
+      "name": "Research & Plan Writer",
+      "version": "1.0.0",
+      "summary": "Research & planning coach — kisi bhi topic pe structured research karke professional action plan likhne ka poora method Lisa ko sikhata hai",
+      "promptHint": "Research aur action plan banane ke liye research_planner method follow karo.",
+      "enabledByDefault": false,
+      "sha256": "d220aee9f73c84c14b89798be92fa664e6d59fb2a4f86a3dde16937d421f772e"
+    },
+    {
+      "id": "system_health_report",
+      "name": "System Health Report",
+      "version": "1.0.0",
+      "summary": "PC ka full health report: CPU cores, RAM usage, disk space, battery aur uptime — sab ek saath",
+      "promptHint": "PC health report ke liye system_health_report helper use karo.",
+      "enabledByDefault": false,
+      "sha256": "1632f6bfbe9bd4244df7b7e7d31033ea57a725aafb8a2bafe24b55d218e36eb3"
+    },
+    {
+      "id": "video_story_studio",
+      "name": "Video Story Studio",
+      "version": "1.2.0",
+      "summary": "Faceless/AI video content ka studio — Boss topic + duration + voiceover language deta hai, Lisa story ko scene-by-scene todkar Desktop ke short-naam folder mein 4 plain .txt files banati hai: script.txt (per-scene voiceover + English scene prompt), video scene prompt.txt (prompts, ek line each), voiceover_prompts.txt (numbered narration), voiceover_scene.txt (smooth TTS-ready narration). Bhaari kaam subagents se; koi Word/PDF/docs nahi.",
+      "promptHint": "Video story, scene prompts aur voiceover files ke liye video_story_studio follow karo.",
+      "enabledByDefault": false,
+      "sha256": "ba3f01a66f1140bbba8bc39cb5a23e22806620ef71b5abcfa74e6c336031006b"
     }
   ]
 }

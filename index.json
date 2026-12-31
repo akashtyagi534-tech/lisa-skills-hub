@@ -1,0 +1,494 @@
+{
+  "repo": "akashtyagi534-tech/lisa-skills-hub",
+  "branch": "main",
+  "manifest": "manifest.json",
+  "updated": "2026-12-31",
+  "skills": [
+    {
+      "id": "offline-call-control",
+      "name": "Offline Call Control",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "core",
+      "sha256": "991b87b307238f88b8bf536d1d65686f797e6b88e58e3c0907b059b931805ab4",
+      "files": []
+    },
+    {
+      "id": "hinglish-companion",
+      "name": "Hinglish Companion",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "core",
+      "sha256": "851aade4f34f65c5b68a8ccff439af419a7c27f037c51aafe383cdf4c48236c3",
+      "files": []
+    },
+    {
+      "id": "study-mode",
+      "name": "Study Mentor",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "core",
+      "sha256": "b739c2bfea8c1260429eae3924f2ed657b7510e8521c1ccfcbd769fd6501160b",
+      "files": []
+    },
+    {
+      "id": "call-secretary",
+      "name": "Call Secretary",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "b93117d933551721b5ed9bf27594b0e8c485a766f57318c1c9dbd76a048ce07d",
+      "path": "skills/call-secretary.md",
+      "files": [
+        {
+          "path": "skills/call-secretary.md",
+          "sha256": "cd05e29bf877b64789882f05801f90a6ff4d423378a81bcf4b754dfd82470100"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-image-gen",
+      "name": "ChatGPT Image Gen",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "976dc0d40c195a49d70ba48f6f437772ccb6a83a43246627c1a1556ee4b69207",
+      "path": "skills/chatgpt-image-gen.md",
+      "files": [
+        {
+          "path": "skills/chatgpt-image-gen.md",
+          "sha256": "18e91521fff47b946c9c8d0f25dd41823d37f61b2a5d5fb07aafe9b96765ca9c"
+        }
+      ]
+    },
+    {
+      "id": "daily-briefing",
+      "name": "Daily Briefing",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "811eeeb24330de015a7e3f868312d75f2a48560ea5c8911b0a642145e46c23d7",
+      "path": "skills/daily-briefing.md",
+      "files": [
+        {
+          "path": "skills/daily-briefing.md",
+          "sha256": "978f68ac4fb81ec4744decde734dadab5eec676081be548a4d47c20c7215b124"
+        }
+      ]
+    },
+    {
+      "id": "music-dj",
+      "name": "Music DJ",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "f8e315ca1df3fe5908752e01259761f9d78db234c6dbc5119d2eb8dfa9fd5389",
+      "path": "skills/music-dj.md",
+      "files": [
+        {
+          "path": "skills/music-dj.md",
+          "sha256": "ace6d7ab7bbfe9e1cffb6906a6206907e8bb8f3a5c76b009f4fec28f1b8468a8"
+        }
+      ]
+    },
+    {
+      "id": "phone-care",
+      "name": "Phone Care",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "83f42fa9fe805b3ae0b8e283fb5311dc828a3791d28428ae863c599cfc1cca00",
+      "path": "skills/phone-care.md",
+      "files": [
+        {
+          "path": "skills/phone-care.md",
+          "sha256": "26ecfe8c68f5dd7d90b0ffe3dabf96709e519f084dd17dc7cb43dbfb73465817"
+        }
+      ]
+    },
+    {
+      "id": "photo-share",
+      "name": "Photo Share",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "bce0885f48a91a7097b8e6748b4c831f430805cb6a4fafa0913d2742cd0475af",
+      "path": "skills/photo-share.md",
+      "files": [
+        {
+          "path": "skills/photo-share.md",
+          "sha256": "d062ad7a350b9a678f4a986a02d0fac78e07a9885be75df918bfb00978f135ce"
+        }
+      ]
+    },
+    {
+      "id": "study-focus",
+      "name": "Study Focus",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "06fefce05e0fc35efa234ac4fc8982fb1ae296be4246d7d5d96e7391b51374a2",
+      "path": "skills/study-focus.md",
+      "files": [
+        {
+          "path": "skills/study-focus.md",
+          "sha256": "0eff68af2238f16d1165c8c774bde123a2d8e384ef0f8beb7e37ea422236a137"
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-pro",
+      "name": "WhatsApp Pro",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "mobile-skills",
+      "sha256": "ad58fc011ae04061ec1daf0fe7d031fe55aab9effbf334301bfb473406543cf4",
+      "path": "skills/whatsapp-pro.md",
+      "files": [
+        {
+          "path": "skills/whatsapp-pro.md",
+          "sha256": "9943d636c2ba983ae6a943e6d2010cc482359e519d8845535be37d9880da5b29"
+        }
+      ]
+    },
+    {
+      "id": "currency_converter",
+      "name": "Currency Converter",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "c48930fd27fde306e7cec8548815d5206ca9cbbf839251742a16765d9e95242a",
+      "path": "skills/currency_converter",
+      "files": [
+        {
+          "path": "skills/currency_converter/skill.json",
+          "sha256": "edbc2b469ca67fbf61b0ee2542f864874e2769acf04d735c29dff9e177c2b1b2"
+        },
+        {
+          "path": "skills/currency_converter/skill.py",
+          "sha256": "a6cf312b6ac96899ea4f3a71545cf7367b4796233364d087b413d4e89a8807d1"
+        }
+      ]
+    },
+    {
+      "id": "email_writing_pro",
+      "name": "Email Writing Pro",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "marketplace-skills",
+      "sha256": "2f837f1c617d85c653b3e54a4badf98851b3cb142ac4166ff176c22c964c82df",
+      "path": "skills/email_writing_pro",
+      "files": [
+        {
+          "path": "skills/email_writing_pro/SKILL.md",
+          "sha256": "a177a34ddbd496062acd770b8a61a7f97c2670093dae9b442d351c3f9666362e"
+        },
+        {
+          "path": "skills/email_writing_pro/skill.json",
+          "sha256": "0e4e40e81db203d0f790b15e2c82c52071411e6d797a41ff0a7ac4cf323ec2ae"
+        }
+      ]
+    },
+    {
+      "id": "excel_dashboard",
+      "name": "Excel Dashboard",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "891397c8a1052fb5e2a8e77c9f9d4c7f518696fa4787c3941efce44aacce4c3e",
+      "path": "skills/excel_dashboard",
+      "files": [
+        {
+          "path": "skills/excel_dashboard/skill.json",
+          "sha256": "c542f5b54063b6952ea19712dfc1cf1727e966fb186ee9f21498a8ed8bbd56ea"
+        },
+        {
+          "path": "skills/excel_dashboard/skill.py",
+          "sha256": "aa6df4ed99ed515c1dcacfe5011ffcbb6718858376b5d1ce01e084c77e98c788"
+        }
+      ]
+    },
+    {
+      "id": "excel_live_edit",
+      "name": "Excel Live Edit",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "7b95d3ea9680b55fe47164767ed27dda4c2d5ac686be2780465a753a94cb4998",
+      "path": "skills/excel_live_edit",
+      "files": [
+        {
+          "path": "skills/excel_live_edit/skill.json",
+          "sha256": "6a79a0dbe62e58c364477056d472deac731d16bafebff2387c0828fa61be9399"
+        },
+        {
+          "path": "skills/excel_live_edit/skill.py",
+          "sha256": "ed62c2c0dc96aafcce9e6433e7c4e961de372eaed84c089d56757945a8069c47"
+        }
+      ]
+    },
+    {
+      "id": "internet_speed_check",
+      "name": "Internet Speed Check",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "7f8f2f63044760e29c01e4ce915a6db55b88bc4ba1baf8e3a737d072ac677b83",
+      "path": "skills/internet_speed_check",
+      "files": [
+        {
+          "path": "skills/internet_speed_check/skill.json",
+          "sha256": "4af0a04f045eb5dcc6cc6fd811761143e560333822e38b6e8adf94eb84fe9597"
+        },
+        {
+          "path": "skills/internet_speed_check/skill.py",
+          "sha256": "f56139d25658ecae4bed3727f038a018f092791ebb364c69d94a479d5cc388eb"
+        }
+      ]
+    },
+    {
+      "id": "interview_prep_coach",
+      "name": "Interview Prep Coach",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "marketplace-skills",
+      "sha256": "410cf11109b7ded67b44293c52e0badc47b1f9d17e7c7fe91c3e303a6267cf6c",
+      "path": "skills/interview_prep_coach",
+      "files": [
+        {
+          "path": "skills/interview_prep_coach/SKILL.md",
+          "sha256": "91ce0ea05631fb45899f7342029f67cec62324eee29674c75d75cc501d7b382f"
+        },
+        {
+          "path": "skills/interview_prep_coach/skill.json",
+          "sha256": "f8e71ba619f16e1ef36d5a4f9d337fa13d786c331b8c80c8eaa775f0794f6f6d"
+        }
+      ]
+    },
+    {
+      "id": "password_generator",
+      "name": "Password Generator",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "be6617d2b46e7159cdaa2658ae497892a903864fa9dd604d311be8bad954e7a8",
+      "path": "skills/password_generator",
+      "files": [
+        {
+          "path": "skills/password_generator/skill.json",
+          "sha256": "b357eff54c4fc456711a4aafb0bb5fcb8d2bfb81037f8c90c7b765985263a920"
+        },
+        {
+          "path": "skills/password_generator/skill.py",
+          "sha256": "e261aeaa938990cd8258c79e3251f6220fc109345183c7425cf9e8e0b52cb1bb"
+        }
+      ]
+    },
+    {
+      "id": "pdf_maker",
+      "name": "PDF Maker",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "70c30509792442db6934db20699cc1e252687ea55d3670a2df59dd77f8e2c8cf",
+      "path": "skills/pdf_maker",
+      "files": [
+        {
+          "path": "skills/pdf_maker/skill.json",
+          "sha256": "c6e5baae35a2d0bf894b346d6cc0acc17bed919d7758d30068d1d05b058711c4"
+        },
+        {
+          "path": "skills/pdf_maker/skill.py",
+          "sha256": "566e2a710bbd7a8dd8b80574e126c6758273c9fec21f7248c987225b27540fb2"
+        }
+      ]
+    },
+    {
+      "id": "research_planner",
+      "name": "Research & Plan Writer",
+      "version": "1.0.0",
+      "type": "prompt",
+      "source": "marketplace-skills",
+      "sha256": "d220aee9f73c84c14b89798be92fa664e6d59fb2a4f86a3dde16937d421f772e",
+      "path": "skills/research_planner",
+      "files": [
+        {
+          "path": "skills/research_planner/SKILL.md",
+          "sha256": "b87c56c316ac2147a17117894b56a131eb181a61d87e73816d96a4427bdf5ac2"
+        },
+        {
+          "path": "skills/research_planner/skill.json",
+          "sha256": "1f3dfecb4d85ba778421595512c7842482c0927e2c484958537d7037a9f3935f"
+        }
+      ]
+    },
+    {
+      "id": "system_health_report",
+      "name": "System Health Report",
+      "version": "1.0.0",
+      "type": "python",
+      "source": "marketplace-skills",
+      "sha256": "1632f6bfbe9bd4244df7b7e7d31033ea57a725aafb8a2bafe24b55d218e36eb3",
+      "path": "skills/system_health_report",
+      "files": [
+        {
+          "path": "skills/system_health_report/skill.json",
+          "sha256": "7cfc82ad3d5976d5b9da97a3cd90a9caae9c32885c60cd7d1dea51cb2785ae02"
+        },
+        {
+          "path": "skills/system_health_report/skill.py",
+          "sha256": "f215d5774f9ff40699b4b0cd47c5c9097310a107abce7bda30ec97d6379525b8"
+        }
+      ]
+    },
+    {
+      "id": "video_story_studio",
+      "name": "Video Story Studio",
+      "version": "1.2.0",
+      "type": "prompt",
+      "source": "marketplace-skills",
+      "sha256": "ba3f01a66f1140bbba8bc39cb5a23e22806620ef71b5abcfa74e6c336031006b",
+      "path": "skills/video_story_studio",
+      "files": [
+        {
+          "path": "skills/video_story_studio/SKILL.md",
+          "sha256": "a37f95f45e3e5f824692543217a1e599316ff24766eed9c01e96438ef01603e7"
+        },
+        {
+          "path": "skills/video_story_studio/skill.json",
+          "sha256": "fd2d96ba83a4db635054dad0893388d04ceac8712a735d8db04bebd06913686c"
+        }
+      ]
+    }
+  ],
+  "fileHashes": {
+    "README.md": {
+      "sha256": "023cfdd7d46ceb5819d0d146d8c70ebbb51e11ea17ce6839a9c43aebc9ed9cf5",
+      "bytes": 1291
+    },
+    "manifest.json": {
+      "sha256": "ba7c5ea45138a76ee4d8f5bb79f44d5f31ab3364167829052ead9a33c94037c9",
+      "bytes": 10780
+    },
+    "skills/call-secretary.md": {
+      "sha256": "cd05e29bf877b64789882f05801f90a6ff4d423378a81bcf4b754dfd82470100",
+      "bytes": 1227
+    },
+    "skills/chatgpt-image-gen.md": {
+      "sha256": "18e91521fff47b946c9c8d0f25dd41823d37f61b2a5d5fb07aafe9b96765ca9c",
+      "bytes": 3128
+    },
+    "skills/currency_converter/skill.json": {
+      "sha256": "edbc2b469ca67fbf61b0ee2542f864874e2769acf04d735c29dff9e177c2b1b2",
+      "bytes": 268
+    },
+    "skills/currency_converter/skill.py": {
+      "sha256": "a6cf312b6ac96899ea4f3a71545cf7367b4796233364d087b413d4e89a8807d1",
+      "bytes": 1272
+    },
+    "skills/daily-briefing.md": {
+      "sha256": "978f68ac4fb81ec4744decde734dadab5eec676081be548a4d47c20c7215b124",
+      "bytes": 1512
+    },
+    "skills/email_writing_pro/SKILL.md": {
+      "sha256": "a177a34ddbd496062acd770b8a61a7f97c2670093dae9b442d351c3f9666362e",
+      "bytes": 1554
+    },
+    "skills/email_writing_pro/skill.json": {
+      "sha256": "0e4e40e81db203d0f790b15e2c82c52071411e6d797a41ff0a7ac4cf323ec2ae",
+      "bytes": 267
+    },
+    "skills/excel_dashboard/skill.json": {
+      "sha256": "c542f5b54063b6952ea19712dfc1cf1727e966fb186ee9f21498a8ed8bbd56ea",
+      "bytes": 353
+    },
+    "skills/excel_dashboard/skill.py": {
+      "sha256": "aa6df4ed99ed515c1dcacfe5011ffcbb6718858376b5d1ce01e084c77e98c788",
+      "bytes": 5832
+    },
+    "skills/excel_live_edit/skill.json": {
+      "sha256": "6a79a0dbe62e58c364477056d472deac731d16bafebff2387c0828fa61be9399",
+      "bytes": 928
+    },
+    "skills/excel_live_edit/skill.py": {
+      "sha256": "ed62c2c0dc96aafcce9e6433e7c4e961de372eaed84c089d56757945a8069c47",
+      "bytes": 25295
+    },
+    "skills/internet_speed_check/skill.json": {
+      "sha256": "4af0a04f045eb5dcc6cc6fd811761143e560333822e38b6e8adf94eb84fe9597",
+      "bytes": 252
+    },
+    "skills/internet_speed_check/skill.py": {
+      "sha256": "f56139d25658ecae4bed3727f038a018f092791ebb364c69d94a479d5cc388eb",
+      "bytes": 1611
+    },
+    "skills/interview_prep_coach/SKILL.md": {
+      "sha256": "91ce0ea05631fb45899f7342029f67cec62324eee29674c75d75cc501d7b382f",
+      "bytes": 1485
+    },
+    "skills/interview_prep_coach/skill.json": {
+      "sha256": "f8e71ba619f16e1ef36d5a4f9d337fa13d786c331b8c80c8eaa775f0794f6f6d",
+      "bytes": 298
+    },
+    "skills/music-dj.md": {
+      "sha256": "ace6d7ab7bbfe9e1cffb6906a6206907e8bb8f3a5c76b009f4fec28f1b8468a8",
+      "bytes": 1124
+    },
+    "skills/password_generator/skill.json": {
+      "sha256": "b357eff54c4fc456711a4aafb0bb5fcb8d2bfb81037f8c90c7b765985263a920",
+      "bytes": 264
+    },
+    "skills/password_generator/skill.py": {
+      "sha256": "e261aeaa938990cd8258c79e3251f6220fc109345183c7425cf9e8e0b52cb1bb",
+      "bytes": 1112
+    },
+    "skills/pdf_maker/skill.json": {
+      "sha256": "c6e5baae35a2d0bf894b346d6cc0acc17bed919d7758d30068d1d05b058711c4",
+      "bytes": 305
+    },
+    "skills/pdf_maker/skill.py": {
+      "sha256": "566e2a710bbd7a8dd8b80574e126c6758273c9fec21f7248c987225b27540fb2",
+      "bytes": 5765
+    },
+    "skills/phone-care.md": {
+      "sha256": "26ecfe8c68f5dd7d90b0ffe3dabf96709e519f084dd17dc7cb43dbfb73465817",
+      "bytes": 1198
+    },
+    "skills/photo-share.md": {
+      "sha256": "d062ad7a350b9a678f4a986a02d0fac78e07a9885be75df918bfb00978f135ce",
+      "bytes": 1147
+    },
+    "skills/research_planner/SKILL.md": {
+      "sha256": "b87c56c316ac2147a17117894b56a131eb181a61d87e73816d96a4427bdf5ac2",
+      "bytes": 2105
+    },
+    "skills/research_planner/skill.json": {
+      "sha256": "1f3dfecb4d85ba778421595512c7842482c0927e2c484958537d7037a9f3935f",
+      "bytes": 284
+    },
+    "skills/study-focus.md": {
+      "sha256": "0eff68af2238f16d1165c8c774bde123a2d8e384ef0f8beb7e37ea422236a137",
+      "bytes": 1025
+    },
+    "skills/system_health_report/skill.json": {
+      "sha256": "7cfc82ad3d5976d5b9da97a3cd90a9caae9c32885c60cd7d1dea51cb2785ae02",
+      "bytes": 242
+    },
+    "skills/system_health_report/skill.py": {
+      "sha256": "f215d5774f9ff40699b4b0cd47c5c9097310a107abce7bda30ec97d6379525b8",
+      "bytes": 2960
+    },
+    "skills/video_story_studio/SKILL.md": {
+      "sha256": "a37f95f45e3e5f824692543217a1e599316ff24766eed9c01e96438ef01603e7",
+      "bytes": 6890
+    },
+    "skills/video_story_studio/skill.json": {
+      "sha256": "fd2d96ba83a4db635054dad0893388d04ceac8712a735d8db04bebd06913686c",
+      "bytes": 587
+    },
+    "skills/whatsapp-pro.md": {
+      "sha256": "9943d636c2ba983ae6a943e6d2010cc482359e519d8845535be37d9880da5b29",
+      "bytes": 1488
+    }
+  }
+}
